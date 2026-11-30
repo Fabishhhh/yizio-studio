@@ -268,3 +268,31 @@ formContactPage.addEventListener("submit", function (event) {
     }
   });
 })();
+
+// Catégories de la page Projets
+(() => {
+  const filters = document.querySelector("#realisations .portfolio-filters");
+  if (!filters) return;
+
+  const categories = Array.from(filters.querySelectorAll("button[aria-controls]"), (button) => ({
+    button,
+    panel: document.getElementById(button.getAttribute("aria-controls"))
+  }));
+
+  if (categories.length === 0 || categories.some(({ panel }) => !panel)) return;
+
+  function selectCategory(selectedButton) {
+    categories.forEach(({ button, panel }) => {
+      const isSelected = button === selectedButton;
+      button.setAttribute("aria-pressed", String(isSelected));
+      panel.hidden = !isSelected;
+    });
+  }
+
+  categories.forEach(({ button }) => {
+    button.addEventListener("click", () => selectCategory(button));
+  });
+
+  selectCategory(categories[0].button);
+  filters.hidden = false;
+})();

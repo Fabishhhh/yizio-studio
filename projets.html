@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WGB9FF9N50"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-WGB9FF9N50');
-</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/png" href="/images/favicon.png">
-  <title>Projets web & réalisations | Yizio</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <title>Réalisations web et communication digitale | Yizio</title>
   <meta
     name="description"
-    content="Découvrez les projets Yizio : création de sites vitrines, refontes UX/UI et expériences web sur mesure pensées pour inspirer confiance et convertir."
+    content="Découvrez les réalisations Yizio en création et refonte de sites internet et en montage vidéo."
   />
   <link rel="canonical" href="https://yizio.fr/projets.html" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WGB9FF9N50"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-WGB9FF9N50');
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,11 +25,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  />
-
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="css/projets.css" />
   <script src="js/script.js" defer></script>
 </head>
@@ -39,7 +35,7 @@
 
   <header class="navbar" id="navbar">
     <a class="logo logo-wordmark" href="index.html" aria-label="Accueil Yizio">
-    <img src="images/yizio_logo.png" alt="Yizio" class="logo-img">
+      <img src="images/yizio_logo.png" alt="Yizio" class="logo-img" />
     </a>
 
     <nav aria-label="Navigation principale">
@@ -52,8 +48,7 @@
     </nav>
 
     <a class="nav-cta magnetic" href="contact.html">
-      Contact
-      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      Contact <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
     </a>
 
     <button class="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -62,83 +57,74 @@
   </header>
 
   <main>
-<section class="projects-hero">
-  <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
-  <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+    <section class="projects-hero">
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
 
-  <div class="projects-hero-inner">
+      <div class="projects-hero-inner">
+        <div class="hero-copy reveal">
+          <h1>
+            Mes réalisations
+            <span>web et communication.</span>
+          </h1>
 
-    <div class="hero-copy reveal">
-      <div class="eyebrow-pill">
-        <span></span>
-        Projets clients et concepts sélectionnés
+          <p>
+            Découvrez les sites que j’ai créés ou refondus, ainsi qu’un exemple
+            de montage vidéo pour YouTube.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#realisations" class="btn btn-primary magnetic">Explorer les projets</a>
+            <a href="contact.html" class="btn btn-secondary">Parler de mon projet</a>
+          </div>
+        </div>
       </div>
-
-      <h1>
-        Des sites pensés <span>pour être</span>
-        <span>beaux, clairs et utiles.</span>
-      </h1>
-
-      <p>
-        Chaque projet part d’un besoin concret : mieux présenter une activité,
-        simplifier un parcours, rassurer un visiteur ou donner une image plus
-        ambitieuse.
-      </p>
-
-      <div class="hero-actions">
-        <a href="#realisations" class="btn btn-primary magnetic">
-          Explorer les projets
-          <i class="fa-solid fa-arrow-down"></i>
-        </a>
-
-        <a href="contact.html" class="btn btn-secondary">
-          Parler de mon projet
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-      </div>
-
-    </div>
-    </div>
     </section>
 
     <section class="portfolio-section section-shell" id="realisations">
-      <div class="section-heading split reveal">
-        <div>
-          <span class="eyebrow">RÉALISATIONS</span>
-          <h2>Trois projets, trois univers et une même exigence.</h2>
-        </div>
-        <p>
-          Cette sélection présente à la fois des projets clients et un concept pédagogique.
-          Le rôle de chaque projet est indiqué clairement.
-        </p>
+      <div class="section-heading reveal">
+        <h2>Les projets Yizio</h2>
       </div>
 
-      <div class="portfolio-list">
-        <article class="case-study reveal">
-          <a class="case-visual spotlight-card" href="https://vipvroom.com" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet VIPVROOM">
+      <div class="portfolio-filters" role="group" aria-label="Catégories de réalisations" hidden>
+        <button type="button" aria-pressed="true" aria-controls="portfolio-web">
+          Sites internet
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="portfolio-communication">
+          Communication digitale
+        </button>
+      </div>
+
+      <div class="portfolio-list" id="portfolio-web">
+        <article class="case-study">
+          <a
+            class="case-visual spotlight-card"
+            href="https://vipvroom.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Voir le site VIPVROOM"
+          >
             <div class="case-browser">
               <div class="case-browser-bar">
-                <div><span></span><span></span><span></span></div>
+                <div aria-hidden="true"><span></span><span></span><span></span></div>
                 <small>vipvroom.com</small>
               </div>
               <div class="case-image-wrap">
-                <img src="images/vipvroom_image.jpg" alt="Aperçu du site VIPVROOM" />
+                <img src="images/vipvroom_image.jpg" alt="Aperçu du site VIPVROOM" loading="lazy" />
               </div>
             </div>
-            <span class="case-cursor">Voir le site <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            <span class="case-cursor" aria-hidden="true">Voir le site</span>
           </a>
 
           <div class="case-copy">
             <div class="case-meta">
-              <span class="case-index">01</span>
               <span class="case-status client">Projet client</span>
             </div>
             <p class="case-type">Site vitrine · VTC</p>
             <h3>VIPVROOM</h3>
             <p class="case-description">
               Création et optimisation d’un site WordPress pour un service de chauffeur VTC.
-              L’objectif : moderniser l’image, faciliter la compréhension de l’offre et améliorer
-              la visibilité du service en ligne.
+              Le projet visait à moderniser son image, clarifier son offre et améliorer sa visibilité en ligne.
             </p>
 
             <div class="case-focus">
@@ -146,7 +132,7 @@
               <ul>
                 <li>Restructuration de l’expérience utilisateur</li>
                 <li>Modernisation de l’interface</li>
-                <li>Optimisation SEO et responsive</li>
+                <li>Optimisation du référencement et adaptation sur mobile</li>
               </ul>
             </div>
 
@@ -155,36 +141,41 @@
             </div>
 
             <a class="case-link" href="https://vipvroom.com" target="_blank" rel="noopener noreferrer">
-              Découvrir VIPVROOM <i class="fa-solid fa-arrow-right"></i>
+              Découvrir VIPVROOM
             </a>
           </div>
         </article>
 
-        <article class="case-study reverse reveal">
-          <a class="case-visual spotlight-card" href="https://cediapsy.com" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet Cédiapsy">
+        <article class="case-study reverse">
+          <a
+            class="case-visual spotlight-card"
+            href="https://cediapsy.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Voir le site Cédiapsy"
+          >
             <div class="case-browser">
               <div class="case-browser-bar">
-                <div><span></span><span></span><span></span></div>
+                <div aria-hidden="true"><span></span><span></span><span></span></div>
                 <small>cediapsy.com</small>
               </div>
               <div class="case-image-wrap">
-                <img src="images/cediapsy_image.png" alt="Aperçu du site Cédiapsy" />
+                <img src="images/cediapsy_image.png" alt="Aperçu du site Cédiapsy" loading="lazy" />
               </div>
             </div>
-            <span class="case-cursor">Voir le site <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            <span class="case-cursor" aria-hidden="true">Voir le site</span>
           </a>
 
           <div class="case-copy">
             <div class="case-meta">
-              <span class="case-index">02</span>
               <span class="case-status client">Projet client</span>
             </div>
             <p class="case-type">Refonte UX/UI · Santé</p>
             <h3>Cédiapsy</h3>
             <p class="case-description">
-              Refonte complète d’un site spécialisé dans l’évaluation diagnostique et
-              l’accompagnement en santé mentale. Le travail a porté sur la confiance,
-              l’accessibilité, la lisibilité des services et la prise de rendez-vous.
+              Refonte complète du site d’un cabinet spécialisé dans l’évaluation diagnostique
+              et l’accompagnement en santé mentale. Le projet clarifie les services du cabinet
+              et simplifie la prise de rendez-vous.
             </p>
 
             <div class="case-focus">
@@ -201,36 +192,44 @@
             </div>
 
             <a class="case-link" href="https://cediapsy.com/" target="_blank" rel="noopener noreferrer">
-              Découvrir Cédiapsy <i class="fa-solid fa-arrow-right"></i>
+              Découvrir Cédiapsy
             </a>
           </div>
         </article>
 
-        <article class="case-study reveal">
-          <a class="case-visual spotlight-card" href="https://saint-joseph.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Voir le concept Lycée Saint-Joseph">
+        <article class="case-study">
+          <a
+            class="case-visual spotlight-card"
+            href="https://saint-joseph.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Voir le concept Lycée Saint-Joseph"
+          >
             <div class="case-browser">
               <div class="case-browser-bar">
-                <div><span></span><span></span><span></span></div>
+                <div aria-hidden="true"><span></span><span></span><span></span></div>
                 <small>saint-joseph.vercel.app</small>
               </div>
               <div class="case-image-wrap">
-                <img src="images/lycee-saint-joseph.png" alt="Aperçu du concept Lycée Saint-Joseph" />
+                <img
+                  src="images/lycee-saint-joseph.png"
+                  alt="Aperçu du concept Lycée Saint-Joseph"
+                  loading="lazy"
+                />
               </div>
             </div>
-            <span class="case-cursor">Voir le concept <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            <span class="case-cursor" aria-hidden="true">Voir le concept</span>
           </a>
 
           <div class="case-copy">
             <div class="case-meta">
-              <span class="case-index">03</span>
               <span class="case-status concept">Concept pédagogique</span>
             </div>
             <p class="case-type">Site institutionnel · Éducation</p>
             <h3>Lycée Saint-Joseph</h3>
             <p class="case-description">
-              Concept de refonte UX/UI réalisé dans un cadre pédagogique, sans commande
-              officielle de l’établissement. L’objectif était d’améliorer la lisibilité,
-              l’accessibilité et la hiérarchisation d’un site scolaire dense.
+              Concept de refonte UX/UI imaginé dans un cadre pédagogique pour rendre
+              les informations du lycée plus lisibles et plus faciles à trouver.
             </p>
 
             <div class="case-focus">
@@ -247,34 +246,103 @@
             </div>
 
             <a class="case-link" href="https://saint-joseph.vercel.app/" target="_blank" rel="noopener noreferrer">
-              Découvrir le concept <i class="fa-solid fa-arrow-right"></i>
+              Découvrir le concept
             </a>
           </div>
         </article>
+      </div>
+
+      <div class="portfolio-list" id="portfolio-communication">
+        <article class="case-study">
+          <a
+            class="case-visual spotlight-card"
+            href="https://youtu.be/DEl3-KdHsOk"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Voir le montage de présaison de l’Amiens SC sur YouTube"
+          >
+            <div class="case-browser">
+              <div class="case-browser-bar">
+                <div aria-hidden="true"><span></span><span></span><span></span></div>
+                <small>YouTube</small>
+              </div>
+              <div class="case-image-wrap">
+                <img
+                  src="images/montage-football.png"
+                  alt="Miniature du montage de présaison de l’Amiens SC"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <span class="case-cursor" aria-hidden="true">Voir la vidéo</span>
+          </a>
+
+          <div class="case-copy">
+            <div class="case-meta">
+              <span class="case-status concept">Projet personnel</span>
+            </div>
+            <p class="case-type">Montage vidéo · Football</p>
+            <h3>Amiens SC — Montage de présaison</h3>
+            <p class="case-description">
+              Un montage conçu pour YouTube autour de la présaison de l’Amiens SC,
+              avec un travail sur le rythme, la sélection des séquences et l’habillage graphique.
+            </p>
+
+            <div class="case-focus">
+              <span>Travail réalisé</span>
+              <ul>
+                <li>Sélection et organisation des séquences</li>
+                <li>Montage et travail sur le rythme</li>
+                <li>Habillage graphique et miniature YouTube</li>
+              </ul>
+            </div>
+
+            <div class="case-tags">
+              <span>Montage vidéo</span><span>Habillage graphique</span><span>YouTube</span>
+            </div>
+
+            <a class="case-link" href="https://youtu.be/DEl3-KdHsOk" target="_blank" rel="noopener noreferrer">
+              Regarder le montage sur YouTube
+            </a>
+          </div>
+        </article>
+
+        <!-- Ajoute ici tes prochaines affiches, flyers ou réalisations de suivi de match. -->
       </div>
     </section>
 
     <section class="project-method section-shell">
       <div class="method-card reveal">
         <div class="method-copy">
-          <span class="eyebrow">DERRIÈRE CHAQUE PROJET</span>
-          <h2>Le design n’est jamais décoratif.</h2>
+          <h2>Du brief à la mise en ligne</h2>
           <p>
-            Chaque écran doit aider le visiteur à comprendre, choisir ou agir.
-            C’est cette logique qui guide la structure, les textes, les interactions
-            et les choix visuels.
+            Pour chaque site ou contenu, nous définissons ensemble le public, le message
+            et le résultat attendu. Je prépare la réalisation, puis vous la validez avant publication.
           </p>
-          <a href="process.html" class="btn btn-light">
-            Découvrir le process
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
+          <a href="offres.html" class="btn btn-light">Découvrir les offres</a>
         </div>
 
         <div class="method-grid">
-          <div><i class="fa-solid fa-compass-drafting"></i><strong>Stratégie</strong><span>Objectifs, cible et message.</span></div>
-          <div><i class="fa-solid fa-pen-ruler"></i><strong>UX/UI</strong><span>Parcours clair et identité forte.</span></div>
-          <div><i class="fa-solid fa-code"></i><strong>Développement</strong><span>Responsive, fluide et propre.</span></div>
-          <div><i class="fa-solid fa-chart-line"></i><strong>Performance</strong><span>Visibilité, vitesse et conversion.</span></div>
+          <div>
+            <i class="fa-solid fa-compass-drafting" aria-hidden="true"></i>
+            <strong>Cadrage</strong>
+            <span>Objectifs, public et message.</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+            <strong>Direction visuelle</strong>
+            <span>Design, identité et habillage.</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+            <strong>Création web</strong>
+            <span>Structure, interface et développement.</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-film" aria-hidden="true"></i>
+            <strong>Création de contenus</strong>
+            <span>Visuels, montage et publication.</span>
+          </div>
         </div>
       </div>
     </section>
@@ -282,13 +350,9 @@
     <section class="final-cta section-shell reveal">
       <div class="final-cta-inner">
         <div>
-          <span class="eyebrow">VOTRE PROJET PEUT ÊTRE LE PROCHAIN</span>
-          <h2>Créons un site que vos clients auront envie d’explorer.</h2>
+          <h2>Parlons de votre projet</h2>
         </div>
-        <a href="contact.html" class="btn btn-primary magnetic">
-          Démarrer mon projet
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
+        <a href="contact.html" class="btn btn-primary magnetic">Démarrer mon projet</a>
       </div>
     </section>
   </main>
@@ -297,9 +361,9 @@
     <div class="footer-main">
       <div class="footer-brand">
         <a class="logo logo-wordmark footer-logo" href="index.html" aria-label="Accueil Yizio">
-    <img src="images/yizio_logo.png" alt="Yizio" class="logo-img">
+          <img src="images/yizio_logo.png" alt="Yizio" class="logo-img" />
         </a>
-        <p>Sites web premium, pensés pour valoriser votre activité et convertir vos visiteurs.</p>
+        <p>Création de sites internet, identité visuelle, montage vidéo et gestion des réseaux sociaux.</p>
       </div>
 
       <div class="footer-column">
