@@ -296,3 +296,31 @@ formContactPage.addEventListener("submit", function (event) {
   selectCategory(categories[0].button);
   filters.hidden = false;
 })();
+
+// Catégories de services sur l’accueil
+(() => {
+  const filters = document.querySelector("#services .service-filters");
+  if (!filters) return;
+
+  const items = Array.from(filters.querySelectorAll("button[aria-controls]"), (button) => ({
+    button,
+    card: document.getElementById(button.getAttribute("aria-controls"))
+  }));
+
+  if (!items.length || items.some(({ card }) => !card)) return;
+
+  function selectService(selectedButton) {
+    items.forEach(({ button, card }) => {
+      const isSelected = button === selectedButton;
+      button.setAttribute("aria-pressed", String(isSelected));
+      card.hidden = !isSelected;
+    });
+  }
+
+  items.forEach(({ button }) => {
+    button.addEventListener("click", () => selectService(button));
+  });
+
+  selectService(items[0].button);
+  filters.hidden = false;
+})();
