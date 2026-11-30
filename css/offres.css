@@ -611,3 +611,31 @@ td i { color: var(--success); }
   *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; }
   .reveal { opacity:1; transform:none; }
 }
+
+[data-offer-panel][hidden] {
+  display: none;
+}
+
+#formules,
+#communication {
+  scroll-margin-top: 7rem;
+}
+
+.offer-switch a[aria-current="true"] {
+  background: #294eff;
+  border-color: #294eff;
+  color: #fff;
+}
+
+#communication .pricing-card > .btn {
+  margin-top: auto;
+}
+
+#communication .pricing-card > p {
+  padding-bottom: 20px;
+}
+
+.how-it-works .start-grid {
+  box-sizing: border-box;
+  padding-inline: clamp(16px, 3vw, 40px);
+}

@@ -230,3 +230,41 @@ formContactPage.addEventListener("submit", function (event) {
     }
   });
 })();
+
+(() => {
+  const switcher = document.querySelector('.offer-switch');
+
+  if (!switcher) return;
+
+  const links = switcher.querySelectorAll('a[aria-controls]');
+  const panels = document.querySelectorAll('[data-offer-panel]');
+
+  function updateOffers() {
+    const activeHash = window.location.hash === '#communication'
+      ? '#communication'
+      : '#formules';
+
+    panels.forEach((panel) => {
+      panel.hidden = '#' + panel.dataset.offerPanel !== activeHash;
+    });
+
+    links.forEach((link) => {
+      if (link.hash === activeHash) {
+        link.setAttribute('aria-current', 'true');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  updateOffers();
+
+  window.addEventListener('hashchange', () => {
+    updateOffers();
+
+    const hash = window.location.hash;
+    if (hash === '#formules' || hash === '#communication') {
+      document.getElementById(hash.slice(1)).scrollIntoView();
+    }
+  });
+})();
