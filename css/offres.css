@@ -680,3 +680,17 @@ td i { color: var(--success); }
 .offers-category-heading .section-heading {
   text-align: center;
 }
+
+.offers-category-heading .section-heading {
+  margin-bottom: 24px;
+}
+
+.offers-category-heading .category-pills {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+#formules,
+#communication {
+  padding-top: 36px;
+}
