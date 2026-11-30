@@ -694,3 +694,11 @@ td i { color: var(--success); }
 #communication {
   padding-top: 36px;
 }
+
+#formules > .section-heading h2,
+#communication > .section-heading h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
