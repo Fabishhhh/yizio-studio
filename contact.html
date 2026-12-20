@@ -22,7 +22,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
     rel="stylesheet"/>
-
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="css/contact.css" />
   <script
   src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
@@ -78,108 +79,117 @@
   </header>
 
   <main>
-<section class="contact-hero">
-  <div class="hero-orb orb-one" aria-hidden="true"></div>
-  <div class="hero-orb orb-two" aria-hidden="true"></div>
 
-  <div class="container contact-hero-inner">
+<!-- CONTACT — PRÉSENTATION ET FORMULAIRE -->
 
-    <div class="hero-copy reveal">
-      <span class="eyebrow">
-        <span class="eyebrow-dot"></span>
-        Contact
-      </span>
+<section class="contact-main section-padding">
+
+  <div class="container contact-layout">
+
+    <aside class="contact-sidebar">
+
+      <!-- INTRODUCTION -->
+
+      <div class="contact-label">
+        <span></span>
+        CONSTRUISONS ENSEMBLE
+      </div>
 
       <h1>
-        Parlons de votre projet.
-        <span>Une bonne collaboration commence ici.</span>
+        Tout commence
+        <span>par une conversation.</span>
       </h1>
 
-      <p>
-        Présentez votre activité, vos objectifs et ce que vous souhaitez
-        améliorer. Je vous répondrai avec une première orientation claire
-        et adaptée à votre besoin.
+      <p class="sidebar-intro">
+        Un projet de site internet ? Besoin de développer
+        votre communication digitale ? Parlons de vos
+        idées, de vos besoins et de vos objectifs.
       </p>
 
-      <div class="hero-actions">
-        <a class="btn btn-primary magnetic" href="#formulaire">
-          Présenter mon projet
-          <span aria-hidden="true">↓</span>
+      <!-- COORDONNÉES -->
+
+      <div class="contact-details">
+
+        <a href="mailto:contact@yizio.fr"
+           class="contact-detail">
+
+          <div class="contact-detail-icon">
+            <i class="fa-regular fa-envelope"></i>
+          </div>
+
+          <div class="contact-detail-content">
+            <span>Écrivez-moi directement</span>
+            <strong>contact@yizio.fr</strong>
+          </div>
+
+          <span class="contact-detail-arrow"
+                aria-hidden="true">↗</span>
+
         </a>
 
-        <a class="btn btn-secondary" href="mailto:contact@yizio.fr">
-          Écrire directement
-          <span aria-hidden="true">↗</span>
-        </a>
+        <div class="contact-detail">
+
+          <div class="contact-detail-icon purple">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+
+          <div class="contact-detail-content">
+            <span>Zone d’intervention</span>
+            <strong>France entière, à distance</strong>
+          </div>
+
+        </div>
+
       </div>
-    </div>
+
+      <!-- DISPONIBILITÉ -->
+
+      <div class="contact-availability">
+        <span class="availability-dot"></span>
+        Disponible pour de nouveaux projets
+      </div>
+
+      <!-- PROCHAINES ÉTAPES -->
+
+      <div class="contact-next">
+
+        <span class="contact-next-label">
+          ET ENSUITE ?
+        </span>
+
+        <div class="contact-next-step">
+          <span>01</span>
+          <p>Je découvre votre projet et vos besoins.</p>
+        </div>
+
+        <div class="contact-next-step">
+          <span>02</span>
+          <p>Je vous propose une première orientation.</p>
+        </div>
+
+        <div class="contact-next-step">
+          <span>03</span>
+          <p>Nous échangeons sur les prochaines étapes.</p>
+        </div>
+
+      </div>
+
+    </aside>
+
+<div class="form-panel" id="formulaire">
+
+  <div class="form-heading">
+
+    <span class="section-kicker">VOTRE PROJET</span>
+
+    <h2>Parlez-moi de votre idée.</h2>
+
+    <p>
+      Quelques informations suffisent pour commencer.
+      Les champs marqués d’un astérisque sont obligatoires.
+    </p>
+
   </div>
-</section>
-
-<section class="contact-main section-padding" id="formulaire">      <div class="container contact-layout">
-        <aside class="contact-sidebar reveal">
-          <span class="section-kicker">Avant de commencer</span>
-          <h2>Quelques informations suffisent pour cadrer votre besoin.</h2>
-
-          <p class="sidebar-intro">
-            Plus votre demande est précise, plus ma première réponse pourra être
-            utile. Vous pouvez néanmoins me contacter même si votre projet n’est
-            encore qu’une idée.
-          </p>
-
-          <div class="contact-info">
-            <article class="info-card">
-              <span class="info-number">01</span>
-              <div>
-                <span class="info-label">Email</span>
-                <a href="mailto:contact@yizio.fr">contact@yizio.fr</a>
-              </div>
-            </article>
-
-            <article class="info-card">
-              <span class="info-number">02</span>
-              <div>
-                <span class="info-label">Disponibilité</span>
-                <p>Ouvert aux nouveaux projets</p>
-              </div>
-            </article>
-
-            <article class="info-card">
-              <span class="info-number">03</span>
-              <div>
-                <span class="info-label">Zone d’intervention</span>
-                <p>France entière, à distance</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="next-steps">
-            <span class="small-label">Après votre message</span>
-
-            <div class="next-step">
-              <span>1</span>
-              <p>Je prends connaissance de votre besoin.</p>
-            </div>
-            <div class="next-step">
-              <span>2</span>
-              <p>Je vous réponds avec mes premières recommandations.</p>
-            </div>
-            <div class="next-step">
-              <span>3</span>
-              <p>Nous planifions un échange si le projet correspond.</p>
-            </div>
-          </div>
-        </aside>
-
-        <div class="form-panel spotlight-card reveal">
-          <div class="form-heading">
-            <span class="section-kicker">Votre demande</span>
-            <h2>Décrivez-moi votre projet.</h2>
-            <p>
-              Les champs marqués d’un astérisque sont nécessaires pour vous
-              répondre.
-            </p>
-          </div>
 
           <form id="contact-form-page" class="contact-form">
             <div class="form-row">
@@ -296,19 +306,54 @@
       </div>
     </section>
 
-    <section class="reassurance section-padding">
-      <div class="container reassurance-panel reveal">
-        <div>
-          <span class="section-kicker">Un premier échange simple</span>
-          <h2>Pas de discours commercial inutile.</h2>
-        </div>
+<!-- LES ENGAGEMENTS YIZIO -->
 
-        <p>
-          Je vous dirai clairement si je peux vous accompagner, quelle solution
-          semble la plus pertinente et comment le projet pourrait s’organiser.
-        </p>
+<section class="contact-promises">
+
+  <div class="container contact-promises-grid">
+
+    <article class="contact-promise">
+
+      <div class="promise-icon">
+        <i class="fa-regular fa-comments"></i>
       </div>
-    </section>
+
+      <div>
+        <h3>Sans engagement</h3>
+        <p>Un premier échange pour comprendre votre projet.</p>
+      </div>
+
+    </article>
+
+    <article class="contact-promise">
+
+      <div class="promise-icon">
+        <i class="fa-regular fa-user"></i>
+      </div>
+
+      <div>
+        <h3>Un interlocuteur unique</h3>
+        <p>Échangez directement avec le fondateur de Yizio.</p>
+      </div>
+
+    </article>
+
+    <article class="contact-promise">
+
+      <div class="promise-icon">
+        <i class="fa-solid fa-bullseye"></i>
+      </div>
+
+      <div>
+        <h3>Une approche personnalisée</h3>
+        <p>Des solutions adaptées à votre activité.</p>
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
   </main>
 
   <footer class="site-footer">

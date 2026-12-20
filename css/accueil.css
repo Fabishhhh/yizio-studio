@@ -213,155 +213,6 @@ button {
 .menu-btn.active span:nth-child(2) { opacity: 0; }
 .menu-btn.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* =========================================================
-   HERO ACCUEIL
-========================================================= */
-
-.hero {
-  position: relative;
-  min-height: auto;
-  height: auto;
-  width: 100%;
-  padding: 160px max(5vw, 24px) 60px;
-  margin: 0;
-  overflow: hidden;
-  isolation: isolate;
-  box-sizing: border-box;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -3;
-  background-image:
-    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
-  background-size: 52px 52px;
-  mask-image: linear-gradient(to bottom, #000 20%, transparent 96%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 20%, transparent 96%);
-}
-
-.hero-inner {
-  position: relative;
-  z-index: 2;
-  width: min(100%, 1240px);
-  margin: 0 auto;
-}
-
-.hero-decoration {
-  position: absolute;
-  z-index: -2;
-  pointer-events: none;
-  border-radius: 50%;
-}
-
-.hero-decoration-one {
-  width: 760px;
-  height: 760px;
-  top: -390px;
-  right: -170px;
-  background:
-    radial-gradient(
-      circle,
-      rgba(108, 140, 255, 0.24),
-      rgba(255, 255, 255, 0) 68%
-    );
-}
-
-.hero-decoration-two {
-  width: 520px;
-  height: 520px;
-  bottom: -285px;
-  left: -210px;
-  background:
-    radial-gradient(
-      circle,
-      rgba(36, 87, 255, 0.14),
-      rgba(255, 255, 255, 0) 70%
-    );
-}
-
-/* TEXTE PRINCIPAL */
-
-.hero-content {
-  max-width: 1040px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.availability-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 9px 14px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.86);
-  color: #475569;
-  box-shadow: var(--shadow-sm);
-  font-size: 0.82rem;
-  font-weight: 600;
-  backdrop-filter: blur(12px);
-}
-
-.availability-pill span {
-  position: relative;
-  width: 8px;
-  height: 8px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: #22c55e;
-}
-
-.availability-pill span::after {
-  content: "";
-  position: absolute;
-  inset: -5px;
-  border-radius: inherit;
-  background: rgba(34, 197, 94, 0.14);
-}
-
-.hero h1 {
-  max-width: 1080px;
-  margin: 30px auto 0;
-  font-family: "Manrope", sans-serif;
-  font-size: clamp(3.5rem, 7.2vw, 7rem);
-  font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: -0.07em;
-}
-
-.hero h1 span {
-  display: block;
-  margin-top: 14px;
-  color: transparent;
-  background:
-    linear-gradient(
-      110deg,
-      var(--primary) 0%,
-      #6985ff 48%,
-      #12a8ce 100%
-    );
-  background-clip: text;
-  -webkit-background-clip: text;
-}
-
-.hero-content > p {
-  max-width: 720px;
-  margin: 30px auto 0;
-  color: var(--muted);
-  font-size: clamp(1.02rem, 1.4vw, 1.18rem);
-}
-
-.hero-actions {
-  margin-top: 36px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-}
-
 .btn {
   min-height: 54px;
   padding: 0 24px;
@@ -820,11 +671,6 @@ button {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-.hero h1 span {
-  line-height: 1.05;
-  padding-bottom: 0.1em;
 }
 
 .projects-cta {
@@ -1325,27 +1171,6 @@ button {
 }
 
 /* =========================================
-   TRANSITION HERO VERS SERVICES
-========================================= */
-
-.hero::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 140px;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    #ffffff
-  );
-  pointer-events: none;
-  z-index: 1;
-}
-
-
-/* =========================================
    INTRODUCTION DES SERVICES
 ========================================= */
 
@@ -1390,6 +1215,510 @@ button {
   color: var(--muted);
 }
 
+/* =========================================================
+   NOUVEL ACCUEIL — YIZIO
+========================================================= */
+
+:root {
+  --primary-dark: #173fc7;
+  --purple: #7857ef;
+}
+
+/* =========================================================
+   HARMONISATION NAVBAR
+========================================================= */
+
+.navbar {
+  width: min(1280px, calc(100% - 36px));
+}
+
+.navbar nav a.active {
+  color: var(--primary);
+}
+
+.navbar nav a.active::after {
+  transform: scaleX(1);
+}
+
+.nav-cta:hover {
+  background: #15243d;
+}
+
+/* =========================================================
+   TRANSITION VERS LES SERVICES
+========================================================= */
+
+#services {
+  padding-top: 45px;
+  scroll-margin-top: 110px;
+}
+
+#projets,
+#accompagnement,
+#methode,
+#agence,
+#faq {
+  scroll-margin-top: 110px;
+}
+
+/* =========================================================
+   HARMONISATION DES AUTRES SECTIONS
+========================================================= */
+
+.section-heading h2 {
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+}
+
+.services-heading h2 span,
+.monthly-heading h2 span {
+  background: linear-gradient(
+    110deg,
+    #2457ff,
+    #7188ff,
+    #7857ef
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#services .service-card h3 {
+  margin-top: 25px;
+}
+
+#services .service-card:nth-child(2) .service-icon {
+  color: #7857ef;
+  background: #f1edff;
+}
+
+#services .service-card:nth-child(2):hover {
+  border-color: rgba(120, 87, 239, 0.3);
+}
+
+#projets .project-list {
+  gap: 75px;
+}
+
+#projets .project-row {
+  gap: 55px;
+}
+
+#projets .project-info h3 {
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.projects-more-btn {
+  color: var(--primary);
+  border-color: var(--line);
+  font-weight: 700;
+}
+
+.projects-more-btn:hover {
+  color: #ffffff;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* =========================================================
+   HERO ACCUEIL — VERSION CENTRÉE
+========================================================= */
+
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 92svh;
+
+  padding: 155px 24px 90px;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(36, 87, 255, 0.065),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 65%,
+      rgba(120, 87, 239, 0.09),
+      transparent 45%
+    ),
+    #ffffff;
+}
+
+/* =========================================================
+   GRILLE D'ARRIÈRE-PLAN
+========================================================= */
+
+.home-hero::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(15, 23, 42, 0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(15, 23, 42, 0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 65px 65px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 65%,
+    transparent 100%
+  );
+}
+
+/* =========================================================
+   CONTENEUR PRINCIPAL
+========================================================= */
+
+.home-hero-inner {
+  width: 100%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* =========================================================
+   DISPONIBILITÉ
+========================================================= */
+
+.home-availability {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 17px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 100px;
+
+  background: rgba(255, 255, 255, 0.85);
+  color: #475569;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  animation: homeAppear 0.7s ease both;
+}
+
+.home-availability > span {
+  width: 8px;
+  height: 8px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: #22c55e;
+
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.12);
+}
+
+/* =========================================================
+   TITRE PRINCIPAL
+========================================================= */
+
+.home-hero h1 {
+  margin: 30px auto 0;
+
+  color: #081225;
+
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(3rem, 6.6vw, 6.8rem);
+  font-weight: 800;
+
+  line-height: 1.08;
+  letter-spacing: -0.065em;
+
+  animation: homeAppear 0.8s 0.1s ease both;
+}
+
+.home-hero h1 span {
+  display: block;
+
+  margin-top: 8px;
+  padding-bottom: 0.1em;
+
+  background: linear-gradient(
+    110deg,
+    #2457ff 0%,
+    #7188ff 48%,
+    #7857ef 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.home-hero-inner > p {
+  max-width: 730px;
+
+  margin: 25px auto 0;
+
+  color: #64748b;
+
+  font-size: 1.15rem;
+  line-height: 1.85;
+
+  animation: homeAppear 0.8s 0.2s ease both;
+}
+
+/* =========================================================
+   BOUTONS
+========================================================= */
+
+.home-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  margin-top: 32px;
+
+  animation: homeAppear 0.8s 0.3s ease both;
+}
+
+.home-actions .btn {
+  min-height: 58px;
+
+  padding: 0 26px;
+
+  border-radius: 14px;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.home-actions .btn-primary {
+  color: #ffffff;
+
+  background: #2457ff;
+  border-color: #2457ff;
+
+  box-shadow: 0 10px 30px rgba(36, 87, 255, 0.2);
+}
+
+.home-actions .btn-primary:hover {
+  background: #173fc7;
+  border-color: #173fc7;
+
+  box-shadow: 0 15px 35px rgba(36, 87, 255, 0.3);
+
+  transform: translateY(-3px);
+}
+
+.home-actions .btn-secondary {
+  color: #0f172a;
+
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.home-actions .btn-secondary:hover {
+  color: #2457ff;
+  border-color: #2457ff;
+
+  transform: translateY(-3px);
+}
+
+.home-actions .btn i {
+  transition: transform 0.3s ease;
+}
+
+.home-actions .btn:hover i {
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   ANIMATION D'APPARITION
+========================================================= */
+
+@keyframes homeAppear {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .home-hero {
+    min-height: 85svh;
+    padding: 145px 24px 75px;
+  }
+
+  .home-hero h1 {
+    font-size: clamp(2.8rem, 6.8vw, 5rem);
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .home-hero {
+    min-height: 85svh;
+    padding: 130px 20px 65px;
+  }
+
+  .home-availability {
+    padding: 8px 12px;
+    font-size: 0.72rem;
+  }
+
+  .home-hero h1 {
+    margin-top: 25px;
+
+    font-size: clamp(2.5rem, 9.5vw, 4.5rem);
+
+    line-height: 1.1;
+    letter-spacing: -0.055em;
+  }
+
+  .home-hero-inner > p {
+    margin-top: 20px;
+
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .home-actions {
+    margin-top: 26px;
+    gap: 10px;
+  }
+
+  .home-actions .btn {
+    min-height: 50px;
+    padding: 0 18px;
+
+    font-size: 0.85rem;
+  }
+
+}
+
+/* =========================================================
+   PETITS ÉCRANS
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .home-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-actions .btn {
+    width: 100%;
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE TABLETTE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  #projets .project-row {
+    gap: 35px;
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+  #services {
+    padding-top: 35px;
+  }
+
+  #projets .project-list {
+    gap: 55px;
+  }
+
+  #projets .project-row,
+  #projets .project-row:nth-child(even) {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  #projets .project-row:nth-child(even) .project-preview,
+  #projets .project-row:nth-child(even) > :not(.project-preview) {
+    grid-column: auto;
+    grid-row: auto;
+    order: initial;
+  }
+
+  #projets .project-info h3 {
+    font-size: 2rem;
+  }
+
+}
+
+/* =========================================================
+   ACCESSIBILITÉ
+========================================================= */
+
+.home-hero a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-hero *,
+  .home-hero *::before,
+  .home-hero *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
 
 /* =========================================
    RESPONSIVE
@@ -1412,10 +1741,6 @@ button {
   #services .services-heading p {
     font-size: 0.96rem;
     margin-top: 20px;
-  }
-
-  .hero::after {
-    height: 90px;
   }
 
 }
@@ -1749,10 +2074,6 @@ button {
 
   .navbar nav.active a:last-child { border-bottom: 0; }
   .navbar nav.active a::after { display: none; }
-  .hero {
-    padding-top: 145px;
-    padding-bottom: 50px;
-  }
 
   .agency-card {
   grid-template-columns: 1fr;
@@ -1784,29 +2105,6 @@ button {
   }
 
   .logo img { width: 96px; }
-
-  .hero {
-    min-height: auto;
-    height: auto;
-    padding: 130px 20px 40px;
-  }
-
-.hero h1 {
-  font-size: clamp(3rem, 12vw, 5.2rem);
-  letter-spacing: -0.06em;
-}
-
-.hero-content > p {
-  font-size: 1rem;
-}
-
-.hero-actions {
-  flex-direction: column;
-}
-
-.hero-actions .btn {
-  width: 100%;
-}
 
   .section-shell {
     width: min(100% - 32px, 1280px);
@@ -1870,14 +2168,6 @@ button {
 
 @media (max-width: 520px) {
   .cursor-glow { display: none; }
-
-.hero h1 {
-  font-size: clamp(2.65rem, 13vw, 3.7rem);
-}
-
-.availability-pill {
-  font-size: 0.72rem;
-}
 
   .service-card h3 {
     margin-top: 48px;
