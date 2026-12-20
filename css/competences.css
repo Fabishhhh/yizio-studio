@@ -52,10 +52,22 @@ button { border: 0; }
 
 .skills-hero {
   position: relative;
-  min-height: 100vh;
-  padding: 165px max(5vw, 24px) 110px;
+  min-height: auto;
+  padding: 160px max(5vw, 24px) 60px;
   overflow: hidden;
   isolation: isolate;
+}
+
+.skills-hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  background: linear-gradient(to bottom, transparent, #ffffff);
+  pointer-events: none;
+  z-index: -1;
 }
 
 .skills-hero::before {
@@ -161,8 +173,8 @@ button { border: 0; }
     linear-gradient(
       110deg,
       var(--primary) 0%,
-      #6f82ff 48%,
-      #7857ef 100%
+      #6985ff 48%,
+      #12a8ce 100%
     );
   background-clip: text;
   -webkit-background-clip: text;
@@ -227,7 +239,18 @@ button { border: 0; }
 .soft-skills-section{padding-top:20px}.soft-panel{max-width:1240px;margin:0 auto;padding:55px;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center;border-radius:30px;color:#fff;background:linear-gradient(135deg,#101522,#171f32);overflow:hidden;position:relative}.soft-panel::before{content:"";position:absolute;width:480px;height:480px;right:-180px;top:-220px;border-radius:50%;background:radial-gradient(circle,rgba(36,87,255,.45),transparent 67%)}.soft-copy,.soft-grid{position:relative;z-index:1}.soft-copy .section-kicker{color:#8cabff}.soft-copy>p{color:#aeb9ca}.soft-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.soft-grid span{min-height:62px;padding:0 17px;display:flex;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(255,255,255,.055);font-size:.88rem;font-weight:700}.soft-grid i{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;color:#8cabff;background:rgba(92,125,255,.15)}
 .final-cta{position:relative;margin:120px max(3vw,18px) 30px;padding:100px max(6vw,24px);overflow:hidden;text-align:center;border-radius:34px;color:#fff;background:#0b0d12}.final-cta>span{position:relative;z-index:2;color:#91adff;font-size:.73rem;font-weight:800;letter-spacing:.14em}.final-cta h2{position:relative;z-index:2;max-width:900px;margin:18px auto 0;font-family:"Manrope",sans-serif;font-size:clamp(2.3rem,4.5vw,4.6rem);line-height:1.06;letter-spacing:-.055em}
 .cta-actions { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 24px; margin-top: 34px; }
-.btn btn-light magnetic { background: white; color: var(--dark); }
+.btn-light {
+  background: white;
+  color: var(--dark);
+}
+.final-cta .btn-light {
+  margin-top: 30px;
+}
+
+.final-cta-content p {
+  margin-top: 20px;
+  color: #afbed3;
+}
 .btn-light:hover { background: #eaf0ff; }
 .cta-link { color: white; font-weight: 700; border-bottom: 1px solid rgba(255,255,255,.4); }
 
@@ -381,3 +404,77 @@ button { border: 0; }
   display: none;
 }.board-content{padding:20px}.hero-copy h1{letter-spacing:-.055em}.expertise-card ul{font-size:.82rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.expertise-board{transform:none}}
+
+/* =========================================
+   INTRODUCTION DES COMPÉTENCES
+========================================= */
+
+#expertises {
+  padding-top: 85px;
+  scroll-margin-top: 90px;
+}
+
+#expertises .expertises-heading {
+  max-width: 950px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+#expertises .expertises-heading .section-kicker {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+#expertises .expertises-heading h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+#expertises .expertises-heading h2 span {
+  display: block;
+  margin-top: 0;
+  color: var(--primary);
+  background: none;
+}
+
+#expertises .expertises-heading p {
+  max-width: 650px;
+  margin: 24px auto 0;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 720px) {
+
+  .skills-hero {
+    padding-bottom: 40px;
+  }
+
+  .skills-hero::after {
+    height: 90px;
+  }
+
+  #expertises {
+    padding-top: 40px;
+  }
+
+  #expertises .expertises-heading {
+    margin-bottom: 42px;
+  }
+
+  #expertises .expertises-heading h2 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+}

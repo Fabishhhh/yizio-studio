@@ -133,10 +133,22 @@ button { border: 0; }
 
 .process-hero {
   position: relative;
-  min-height: 100vh;
-  padding: 165px max(5vw, 24px) 110px;
+  min-height: auto;
+  padding: 160px max(5vw, 24px) 60px;
   overflow: hidden;
   isolation: isolate;
+}
+
+.process-hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  background: linear-gradient(to bottom, transparent, #ffffff);
+  pointer-events: none;
+  z-index: -1;
 }
 
 .process-hero::before {
@@ -240,9 +252,9 @@ button { border: 0; }
   background:
     linear-gradient(
       110deg,
-      var(--primary) 0%,
-      #6f82ff 48%,
-      #7c56ff 100%
+var(--primary) 0%,
+#6985ff 48%,
+#12a8ce 100%
     );
   background-clip: text;
   -webkit-background-clip: text;
@@ -496,4 +508,71 @@ button { border: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
+}
+
+/* =========================================
+   INTRODUCTION DE LA MÉTHODE
+========================================= */
+
+#methode {
+  padding-top: 85px;
+  scroll-margin-top: 90px;
+}
+
+#methode .method-heading {
+  max-width: 950px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+#methode .method-heading .section-kicker {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+#methode .method-heading h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+#methode .method-heading h2 span {
+  color: var(--primary);
+}
+
+#methode .method-heading p {
+  max-width: 650px;
+  margin: 24px auto 0;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  .process-hero {
+    padding-bottom: 40px;
+  }
+
+  .process-hero::after {
+    height: 90px;
+  }
+
+  #methode {
+    padding-top: 40px;
+  }
+
+  #methode .method-heading {
+    margin-bottom: 42px;
+  }
+
+  #methode .method-heading h2 {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
 }

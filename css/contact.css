@@ -310,7 +310,7 @@ button {
   height: 7px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: var(--yellow-dark);
+  background: #2f5bff;
 }
 
 .eyebrow-dot::after {
@@ -337,10 +337,10 @@ button {
   color: transparent;
   background:
     linear-gradient(
-      110deg,
-      var(--yellow-dark) 0%,
-      #efc84c 34%,
-      #687dff 100%
+  110deg,
+  #2457ff 0%,
+  #6985ff 48%,
+  #12a8ce 100%
     );
   background-clip: text;
   -webkit-background-clip: text;
@@ -364,41 +364,42 @@ button {
 
 .btn {
   min-height: 54px;
-  padding: 0 23px;
+  padding: 0 22px;
+  border-radius: 15px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 11px;
-  border: 1px solid transparent;
-  border-radius: 16px;
-  font-size: 14px;
-  font-weight: 800;
+  gap: 10px;
+  font-weight: 700;
+  transition: 0.25s ease;
   text-decoration: none;
-  transition: 0.3s ease;
 }
 
 .btn-primary {
-  color: #111318;
-  background: var(--yellow);
-  box-shadow: 0 14px 30px rgba(232, 183, 46, 0.24);
+  color: #fff;
+  background: #2f5bff;
+  box-shadow: 0 14px 32px rgba(47, 91, 255, 0.25);
+  border: 1px solid #2f5bff;
 }
 
 .btn-primary:hover {
+  color: #fff;
+  background: #2f5bff;
+  border-color: #2f5bff;
   transform: translateY(-3px);
-  background: #fbd566;
-  box-shadow: 0 19px 38px rgba(232, 183, 46, 0.28);
+  box-shadow: 0 18px 38px rgba(47, 91, 255, 0.30);
 }
 
 .btn-secondary {
   color: var(--text);
-  border-color: var(--line);
-  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.82);
 }
 
 .btn-secondary:hover {
   transform: translateY(-3px);
-  border-color: rgba(17, 19, 24, 0.22);
-  box-shadow: 0 12px 30px rgba(35, 43, 67, 0.07);
+  border-color: #b9c8ed;
+  background: #f8faff;
 }
 
 /* CONTACT LAYOUT */
